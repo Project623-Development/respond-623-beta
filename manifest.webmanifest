@@ -1,0 +1,18 @@
+{
+  "name": "RESPOND 623",
+  "short_name": "RESPOND 623",
+  "description": "Private development prototype. Not an emergency service.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#101c2c",
+  "theme_color": "#101c2c",
+  "icons": [
+    {
+      "src": "./respond-icon.png",
+      "sizes": "1254x1254",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
